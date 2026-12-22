@@ -2,7 +2,7 @@
 
 A Claude Code / Codex skill: **how a GoHighLevel system should look before anyone builds it.**
 
-House conventions for building GoHighLevel systems — workflow naming and structure, tag/field/custom-value discipline, pipeline and opportunity decisions, copy rules, and the pre-build approval document the operator signs off before anything gets created. Account-agnostic, for ANY GHL sub-account. Use whenever designing, building, editing, reviewing, or discussing GHL workflows, automations, pipelines, stages, opportunities, tags, custom fields, custom values, calendars, or AI agents — even if the user never says "conventions" or "standards". Load it BEFORE proposing a design or creating any GHL object, so the proposal already looks the way the operator wants it.
+"House rules for any GoHighLevel build: names, tags, fields, pipelines, copy, and the approval document. Load before you propose or create anything in an account."
 
 ## Install
 
@@ -66,7 +66,7 @@ assets/example-prebuild-doc.html an approved worked example
 ## This repo is a mirror
 
 Published from the [uxie-ghl-factory](https://github.com/uxieee/uxie-ghl-factory) plugin's copy
-at every plugin release — currently **1.47.0**. Please open issues and pull requests
+at every plugin release — currently **1.48.0**. Please open issues and pull requests
 **there**; edits made here are overwritten on the next publish.
 
 ## License
